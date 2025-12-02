@@ -1,6 +1,6 @@
 :root {
-    --bg-color: #1a2332;
-    --bg-light: #2a3544;
+    --bg-color: #0a0f1c;
+    --bg-light: #0d1221;
     --text-color: #e0e0e0;
     --primary-color: #0052D4;
     --accent-color: #4364F7;
@@ -16,7 +16,7 @@
 
 body {
     font-family: 'Inter', sans-serif;
-    background: linear-gradient(135deg, #1a2332 0%, #2a3544 100%);
+    background-color: #0a0f1c;
     color: var(--text-color);
     line-height: 1.6;
     overflow-x: hidden;
@@ -41,7 +41,7 @@ h1, h2, h3 {
     top: 0;
     width: 100%;
     padding: 1rem 5%;
-    background: rgba(26, 35, 50, 0.7);
+    background: rgba(10, 15, 28, 0.8);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--glass-border);
     z-index: 1000;
@@ -59,21 +59,22 @@ nav {
     display: flex;
     align-items: center;
     gap: 10px;
-    background: rgba(255, 255, 255, 0.9);
-    padding: 8px 15px;
-    border-radius: 8px;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
 }
 
 .logo {
-    height: 60px;
+    height: 80px;
     width: auto;
-    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+    filter: brightness(1.1) drop-shadow(0 2px 8px rgba(0,0,0,0.3));
 }
 
 .logo-text {
     font-weight: 700;
-    font-size: 1.2rem;
-    color: #1a2332;
+    font-size: 1.3rem;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
 }
 
 .nav-links {
@@ -134,7 +135,7 @@ nav {
     padding: 0 10%;
     position: relative;
     overflow: hidden;
-    background: linear-gradient(135deg, #2a3544 0%, #1a2332 100%);
+    background: #0d1221;
 }
 
 .hero-content {
@@ -196,7 +197,7 @@ nav {
 /* Services Section */
 .services-section {
     padding: 5rem 10%;
-    background: linear-gradient(135deg, #2d3e52 0%, #1f2937 100%);
+    background: #0d1221;
 }
 
 .section-title {
@@ -239,7 +240,7 @@ nav {
 .about-section {
     padding: 5rem 10%;
     text-align: center;
-    background: linear-gradient(135deg, #1f2937 0%, #2d3e52 100%);
+    background: #0a0f1c;
 }
 
 .about-content {
@@ -257,7 +258,7 @@ nav {
     padding: 5rem 10%;
     display: flex;
     justify-content: center;
-    background: linear-gradient(135deg, #2a3544 0%, #1a2332 100%);
+    background: #0d1221;
 }
 
 .contact-box {
@@ -284,7 +285,7 @@ footer {
     border-top: 1px solid var(--glass-border);
     text-align: center;
     color: #999;
-    background: #1a2332;
+    background: #0a0f1c;
 }
 
 .footer-content {
@@ -334,12 +335,19 @@ footer {
     }
     
     .logo-container {
-        padding: 5px 10px;
-    }
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+}
     
     .logo {
-        height: 50px;
-    }
+    height: 80px;
+    width: auto;
+    filter: brightness(1.1) drop-shadow(0 2px 8px rgba(0,0,0,0.3));
+}
 }
 
 /* Fix for sections being hidden behind header */
@@ -349,4 +357,40 @@ section {
 
 .hero-section {
     scroll-margin-top: 0;
+}
+
+/* Language Switcher */
+.lang-switcher {
+    list-style: none;
+}
+
+.lang-btn {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+}
+
+.lang-btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px);
+}
+
+/* Improve language button styling */
+.lang-btn {
+    font-size: 1.5rem !important;
+    padding: 0.3rem 0.6rem !important;
+    background: transparent !important;
+    border: 2px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 8px !important;
+}
+
+.lang-btn:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-color: rgba(255, 255, 255, 0.5) !important;
 }

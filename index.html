@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,14 +14,17 @@
     <header class="glass-header">
         <nav>
             <div class="logo-container">
-                <img src="logo.jpg" alt="MTechCode Logo" class="logo">
+                <img src="logo_transparent.png" alt="MTechCode Logo" class="logo">
                 <span class="logo-text">MTechCode</span>
             </div>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home" data-lang-pt="Início" data-lang-en="Home">Início</a></li>
+                <li><a href="#services" data-lang-pt="Serviços" data-lang-en="Services">Serviços</a></li>
+                <li><a href="#about" data-lang-pt="Sobre" data-lang-en="About">Sobre</a></li>
+                <li><a href="#contact" data-lang-pt="Contato" data-lang-en="Contact">Contato</a></li>
+                <li class="lang-switcher">
+                    <button id="langBtn" class="lang-btn">🇺🇸</button>
+                </li>
             </ul>
         </nav>
     </header>
@@ -29,65 +32,102 @@
     <main>
         <section id="home" class="hero-section">
             <div class="hero-content">
-                <h1>Transforming <span class="gradient-text">Technology</span> into Business Value</h1>
-                <p>Expert Engineering Management, AI Solutions, and High-Performance Systems.</p>
+                <h1 data-lang-pt="Transformando <span class='gradient-text'>Tecnologia</span> em Valor de Negócio" 
+                    data-lang-en="Transforming <span class='gradient-text'>Technology</span> into Business Value">
+                    Transformando <span class="gradient-text">Tecnologia</span> em Valor de Negócio
+                </h1>
+                <p data-lang-pt="Gestão de Engenharia Especializada, Soluções de IA e Sistemas de Alta Performance." 
+                   data-lang-en="Expert Engineering Management, AI Solutions, and High-Performance Systems.">
+                    Gestão de Engenharia Especializada, Soluções de IA e Sistemas de Alta Performance.
+                </p>
                 <div class="hero-buttons">
-                    <a href="#services" class="cta-button primary">Our Expertise</a>
-                    <a href="#contact" class="cta-button secondary">Get in Touch</a>
+                    <a href="#services" class="cta-button primary" 
+                       data-lang-pt="Nossa Expertise" 
+                       data-lang-en="Our Expertise">Nossa Expertise</a>
+                    <a href="#contact" class="cta-button secondary" 
+                       data-lang-pt="Entre em Contato" 
+                       data-lang-en="Get in Touch">Entre em Contato</a>
                 </div>
             </div>
             <div class="hero-visual">
-                <!-- Abstract tech visual using CSS/SVG -->
                 <div class="tech-circle"></div>
                 <div class="tech-circle inner"></div>
             </div>
         </section>
 
         <section id="services" class="services-section">
-            <h2 class="section-title">What We Do</h2>
+            <h2 class="section-title" 
+                data-lang-pt="O Que Fazemos" 
+                data-lang-en="What We Do">O Que Fazemos</h2>
             <div class="cards-grid">
                 <div class="card">
                     <div class="card-icon">💻</div>
-                    <h3>Software Development</h3>
-                    <p>Building robust, scalable systems using modern architectures. From web apps to complex backend infrastructure.</p>
+                    <h3 data-lang-pt="Desenvolvimento de Software" 
+                        data-lang-en="Software Development">Desenvolvimento de Software</h3>
+                    <p data-lang-pt="Construindo sistemas robustos e escaláveis usando arquiteturas modernas. De aplicações web a infraestrutura backend complexa." 
+                       data-lang-en="Building robust, scalable systems using modern architectures. From web apps to complex backend infrastructure.">
+                        Construindo sistemas robustos e escaláveis usando arquiteturas modernas. De aplicações web a infraestrutura backend complexa.
+                    </p>
                 </div>
                 <div class="card">
                     <div class="card-icon">🤖</div>
-                    <h3>AI & Automation</h3>
-                    <p>Integrating Artificial Intelligence to optimize workflows and create smarter products.</p>
+                    <h3 data-lang-pt="IA & Automação" 
+                        data-lang-en="AI & Automation">IA & Automação</h3>
+                    <p data-lang-pt="Integrando Inteligência Artificial para otimizar fluxos de trabalho e criar produtos mais inteligentes." 
+                       data-lang-en="Integrating Artificial Intelligence to optimize workflows and create smarter products.">
+                        Integrando Inteligência Artificial para otimizar fluxos de trabalho e criar produtos mais inteligentes.
+                    </p>
                 </div>
                 <div class="card">
                     <div class="card-icon">🚀</div>
-                    <h3>Engineering Management</h3>
-                    <p>Strategic leadership for tech teams. Process optimization, mentoring, and delivery management.</p>
+                    <h3 data-lang-pt="Gestão de Engenharia" 
+                        data-lang-en="Engineering Management">Gestão de Engenharia</h3>
+                    <p data-lang-pt="Liderança estratégica para equipes de tecnologia. Otimização de processos, mentoria e gestão de entregas." 
+                       data-lang-en="Strategic leadership for tech teams. Process optimization, mentoring, and delivery management.">
+                        Liderança estratégica para equipes de tecnologia. Otimização de processos, mentoria e gestão de entregas.
+                    </p>
                 </div>
             </div>
         </section>
 
         <section id="about" class="about-section">
             <div class="about-content">
-                <h2 class="section-title">About MTechCode</h2>
-                <p>Founded by an experienced <strong>Engineering Manager</strong> and Tech Lead, MTechCode bridges the gap between technical complexity and business goals.</p>
-                <p>We don't just write code; we build engineering cultures and deliver sustainable technology solutions.</p>
+                <h2 class="section-title" 
+                    data-lang-pt="Sobre MTechCode" 
+                    data-lang-en="About MTechCode">Sobre MTechCode</h2>
+                <p data-lang-pt="Fundada por um <strong>Engineering Manager</strong> e Tech Lead experiente, a MTechCode conecta complexidade técnica e objetivos de negócio." 
+                   data-lang-en="Founded by an experienced <strong>Engineering Manager</strong> and Tech Lead, MTechCode bridges the gap between technical complexity and business goals.">
+                    Fundada por um <strong>Engineering Manager</strong> e Tech Lead experiente, a MTechCode conecta complexidade técnica e objetivos de negócio.
+                </p>
+                <p data-lang-pt="Não apenas escrevemos código; construímos culturas de engenharia e entregamos soluções tecnológicas sustentáveis." 
+                   data-lang-en="We don't just write code; we build engineering cultures and deliver sustainable technology solutions.">
+                    Não apenas escrevemos código; construímos culturas de engenharia e entregamos soluções tecnológicas sustentáveis.
+                </p>
             </div>
         </section>
 
         <section id="contact" class="contact-section">
             <div class="contact-box">
-                <h2>Ready to elevate your tech?</h2>
-                <p>Let's discuss your next project or leadership challenge.</p>
-                <a href="mailto:mtechcodesolucoesdigitais@gmail.com" class="cta-button primary">Contact Us</a>
+                <h2 data-lang-pt="Pronto para elevar sua tecnologia?" 
+                    data-lang-en="Ready to elevate your tech?">Pronto para elevar sua tecnologia?</h2>
+                <p data-lang-pt="Vamos discutir seu próximo projeto ou desafio de liderança." 
+                   data-lang-en="Let's discuss your next project or leadership challenge.">
+                    Vamos discutir seu próximo projeto ou desafio de liderança.
+                </p>
+                <a href="mailto:mtechcodesolucoesdigitais@gmail.com" class="cta-button primary" 
+                   data-lang-pt="Entre em Contato" 
+                   data-lang-en="Contact Us">Entre em Contato</a>
             </div>
         </section>
     </main>
 
     <footer>
         <div class="footer-content">
-            <p>&copy; 2025 MTechCode. All rights reserved.</p>
+            <p data-lang-pt="&copy; 2025 MTechCode. Todos os direitos reservados." 
+               data-lang-en="&copy; 2025 MTechCode. All rights reserved.">&copy; 2025 MTechCode. Todos os direitos reservados.</p>
             <div class="social-links">
-                <a href="#">LinkedIn</a>
-                <a href="#">GitHub</a>
-                <a href="#">Twitter</a>
+                <a href="https://www.linkedin.com/in/marcio-mendes/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/marciojr" target="_blank">GitHub</a>
             </div>
         </div>
     </footer>
